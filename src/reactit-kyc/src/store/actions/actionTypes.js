@@ -1,0 +1,6 @@
+export const SET_LOADING_TRUE = 'SET_LOADING_TRUE';
+export const SET_LOADING_FALSE = 'SET_LOADING_FALSE';
+export const TRY_REGISTER = 'TRY_REGISTER';
+export const TRY_AUTH = 'TRY_AUTH';
+export const TRY_ACCOUNT = 'TRY_ACCOUNT';
+export const SET_FIRST_SECURITY = 'SET_FIRST_SECURITY';
