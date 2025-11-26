@@ -1,0 +1,1 @@
+export {AppStack,tabsStack} from '../navigation'
